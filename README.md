@@ -1,4 +1,4 @@
-# 🎓 ITM University – Academic AI Intelligence Portal
+# 🎓 University – Academic AI Intelligence Portal
 
 An AI-oriented academic information portal designed to bring university academic resources, policies, student data interfaces, and intelligent assistance concepts together in one centralized platform.
 
